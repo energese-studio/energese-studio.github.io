@@ -1,6 +1,6 @@
-# energese-project.github.io
+# energese-studio.github.io
 
-The homepage for the [Energese Project](https://energese-project.github.io/) — Howard T.
+The homepage for the [Energese Project](https://energese-studio.github.io/) — Howard T.
 Odum's Energy Systems Language as executable, citable software.
 
 A static site built from the [boba](https://github.com/sholtomaud/boba) template: Vite,

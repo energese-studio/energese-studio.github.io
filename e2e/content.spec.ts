@@ -13,7 +13,7 @@ test('the projects page lists all three repositories', async ({ page }) => {
 // links array failed to render would still show its blurb and look fine.
 test('every project card links to its repository', async ({ page }) => {
   await page.goto('/projects');
-  const repoLinks = page.locator('#project-list a[href^="https://github.com/energese-project/"]');
+  const repoLinks = page.locator('#project-list a[href^="https://github.com/energese-studio/"]');
   await expect(repoLinks).toHaveCount(3);
 });
 

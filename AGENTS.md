@@ -4,12 +4,12 @@ The standard for this repository. Read it before changing anything.
 
 ## 1. What this is
 
-The public homepage for the `energese-project` organisation. It is a static site: no server,
+The public homepage for the `energese-studio` organisation. It is a static site: no server,
 no database, no API. Its job is to state what the project is trying to do and to point at the
 three repositories that do it.
 
 It is an **organisation** Pages site, served from the domain root
-(`https://energese-project.github.io/`), not from `/<repo>/`. Two things follow, and both have
+(`https://energese-studio.github.io/`), not from `/<repo>/`. Two things follow, and both have
 already been got wrong once in the template this was built from:
 
 - `base` in [`vite.config.js`](vite.config.js) is `/`, not `./`. A relative base resolves asset
