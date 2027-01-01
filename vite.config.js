@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 // `base` is '/' and not './'.
 //
 // This is an organisation Pages site served from the domain root
-// (https://energese-project.github.io/), not a project site served from
+// (https://energese-studio.github.io/), not a project site served from
 // /<repo>/. A relative base emits asset URLs relative to the *requested*
 // path, so a deep link like /projects would resolve ./assets/index.js
 // against /projects/ and 404. Every route is served the same document — see
